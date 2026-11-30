@@ -7,6 +7,20 @@ Sol Advisor is a Codex-only workflow for capability-routed software delivery. Yo
 bring the goal and constraints; Sol owns the plan, implementation or delegation,
 verification, and acceptance.
 
+## PEN-76 pull request pilot (HK227 fork)
+
+For a first observation, use a documentation-only pull request from a branch
+in `HK227/sol-advisor` targeting `main`. Mark it ready for review and record
+the exact head and base commits.
+
+- Require evidence from the PR-triggered `sol-advisor-verify` job and
+  current-head Code and Security reviews with no unresolved findings.
+- Use the reviewed `pen76-sol-advisor-observe` command from the management
+  checkout of `HK227/Penetration-Testing` to evaluate that exact PR, head,
+  and base. An incomplete or changed result stops the pilot.
+- An observation does not publish a check or authorize a merge. Candidate
+  publication and any required-check ruleset are separate decisions.
+
 ## Go deeper
 
 I write [**Attention Heads**](https://attentionheads.substack.com/?utm_source=github&utm_medium=readme&utm_campaign=sol-advisor) — deep, evidence-backed writing on AI, cognition, and agentic engineering. The **Agentic Engineering Field Notes** series is where I publish practical advice on the craft of using AI. [Subscribe](https://attentionheads.substack.com/subscribe?utm_source=github&utm_medium=readme&utm_campaign=sol-advisor) to get new posts to your inbox.
