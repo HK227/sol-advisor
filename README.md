@@ -13,6 +13,8 @@ I write [**Attention Heads**](https://attentionheads.substack.com/?utm_source=gi
 
 ## Quick start
 
+For the manual solo workflow in Codex Work, see the [vNext manual handoff guide (Japanese)](docs/vnext-manual-handoff.md).
+
 You need a current Codex CLI or ChatGPT desktop app with plugins enabled, GPT-5.6
 Sol / High for the primary session, native custom-agent support, and jq. GPT-5.6
 Luna / Max or Terra / High access is needed only when the selected route delegates.
